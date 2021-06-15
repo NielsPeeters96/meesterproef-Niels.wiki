@@ -16,6 +16,7 @@ Zorg ervoor dat Node JS, Express, MongooseDB en D3 geïnstalleerd is. Daarnaast 
     npm install mongoose
     ```
 ## Log-in systeem
+Binnen de tijd ben ik niet toegekomen aan een log-in systeem. Er kan een registratie/login formulier opgesteld worden die gekoppeld wordt met MongooseDB waar de user name en wachtwoord in worden opgeslagen met de bijbehorende informatie. Let hierbij wel op dat Hipper veel gegevens niet mag opslaan vanwege privacy rechten.
 
 ## D3 grafiek
 Er is momenteel één lijn grafiek geïmplementeerd met D3. De bestanden Index.JS en pamscore.ejs zorgen ervoor dat deze op de plek komt te staan waar die nu staat. Op dit moment is er een andere API ingesteld op de grafiek, omdat wij geen gebruik konden maken van de API van Hipper. De bedoeling is natuurlijk dat de dagelijkse scores in deze grafiek komt te staan. Verander bovenin de API link naar de API link van Hipper, vervolgens vind je onderin mij var line wat er op de x en y as komt te staan. Dit moeten elementen uit jullie eigen API zijn dus bijvoorbeeld date en values wat er nu ook in de grafiek staat.
@@ -39,8 +40,10 @@ Er is momenteel één lijn grafiek geïmplementeerd met D3. De bestanden Index.J
 De volgende stap die ik zou doen binnen dit proces was om een knop bij de grafiek te zetten om de grafiek te veranderen in een staafdiagram dat de revalidant zelf kan aanklikken wat hij of zij het overzichtelijkst vindt. Daarbij is het ook belangrijk dat de revalidant kan aanklikken of zij de informatie van alleen deze week willen zien of bijvoorbeeld een maandelijks overzicht om te kijken of het steeds beter gaat.
 
 ## Doelen instellen
+Het kopje doelen instellen staat er alleen nog statisch. Uiteindelijk is de bedoeling dat wanneer je deze doelen samen met je therapeut instelt dat ze voor 1 week vast staan en daarna weer opnieuw ingesteld kunnen worden. Wanneer je dit instelt moeten de rondjes op de dashboard pagina deze waarde overnemen. Daarnaast is het belangrijk dat het PAM apparaat per user gekoppeld wordt met de website, omdat je anders geen waarde hebt die je kunt vergelijken met je doel. De interface van deze pagina is ook nog beperkt en biedt veel mogelijkheden om verbetert te worden, kijk [hier](https://github.com/NielsPeeters96/meesterproef-Niels/wiki/Inspiratie)bijvoorbeeld bij de voorbeelden die ik heb laten zien bij inspiratie.
 
 ## Navigatie
+De navigatie is momenteel een SVG bestand die ik heb gedownload en als afbeelding heb geïmplementeerd. Later is het natuurlijk de bedoeling dat dit met CSS en icoontjes wordt gedaan, zodat je dit altijd kunt aanpassen mochten er meer pagina's bijkomen of juist pagina's verdwijnen. Ik heb een navigatie balk over de afbeelding gezet met linkjes naar andere pagina's.
 
 ## MongooseDB
-
+Ben ik me momenteel in aan het verdiepen en over twee weken als ik klaar ben zal ik hier nog neerzetten wat er eventueel verder mee gedaan kan worden. In ieder geval wanneer het inlog systeem gemaakt wordt kan MongooseDB de user opslaan. Daarnaast is het de bedoeling dat de dagelijkse activiteiten per user worden bijgehouden in de database en wanneer je de datum aanpast op de kalender de afgeronde activiteiten van die dag er komen te staan.
