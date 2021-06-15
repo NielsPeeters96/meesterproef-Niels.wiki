@@ -27,7 +27,7 @@ Er is momenteel één lijn grafiek geïmplementeerd met D3. De bestanden Index.J
 
 2. X & Y as
     ```bash
-var line = d3.line()
+    var line = d3.line()
     .x(function(d) { return x(d.date)})
     .y(function(d) { return y(d.value)})
     x.domain(d3.extent(data, function(d) { return d.date }));
