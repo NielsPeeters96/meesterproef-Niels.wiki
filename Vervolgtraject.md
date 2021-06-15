@@ -34,6 +34,8 @@ Er is momenteel één lijn grafiek geïmplementeerd met D3. De bestanden Index.J
     y.domain(d3.extent(data, function(d) { return d.value }));
     ```   
 
+[Hier](https://www.tutorialsteacher.com/d3js/create-bar-chart-using-d3js) één resource bij hulp voor het maken van een staafdiagram
+
 De volgende stap die ik zou doen binnen dit proces was om een knop bij de grafiek te zetten om de grafiek te veranderen in een staafdiagram dat de revalidant zelf kan aanklikken wat hij of zij het overzichtelijkst vindt. Daarbij is het ook belangrijk dat de revalidant kan aanklikken of zij de informatie van alleen deze week willen zien of bijvoorbeeld een maandelijks overzicht om te kijken of het steeds beter gaat.
 
 ## Doelen instellen
