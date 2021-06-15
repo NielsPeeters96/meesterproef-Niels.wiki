@@ -45,5 +45,7 @@ Het kopje doelen instellen staat er alleen nog statisch. Uiteindelijk is de bedo
 ## Navigatie
 De navigatie is momenteel een SVG bestand die ik heb gedownload en als afbeelding heb geïmplementeerd. Later is het natuurlijk de bedoeling dat dit met CSS en icoontjes wordt gedaan, zodat je dit altijd kunt aanpassen mochten er meer pagina's bijkomen of juist pagina's verdwijnen. Ik heb een navigatie balk over de afbeelding gezet met linkjes naar andere pagina's.
 
+![Navigatie](https://github.com/NielsPeeters96/meesterproef-Niels/blob/main/public/images/Navigatie.png?raw=true)
+
 ## MongooseDB
 Ben ik me momenteel in aan het verdiepen en over twee weken als ik klaar ben zal ik hier nog neerzetten wat er eventueel verder mee gedaan kan worden. In ieder geval wanneer het inlog systeem gemaakt wordt kan MongooseDB de user opslaan. Daarnaast is het de bedoeling dat de dagelijkse activiteiten per user worden bijgehouden in de database en wanneer je de datum aanpast op de kalender de afgeronde activiteiten van die dag er komen te staan.
