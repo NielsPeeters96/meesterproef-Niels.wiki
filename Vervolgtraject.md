@@ -40,7 +40,11 @@ Er is momenteel één lijn grafiek geïmplementeerd met D3. De bestanden Index.J
 De volgende stap die ik zou doen binnen dit proces was om een knop bij de grafiek te zetten om de grafiek te veranderen in een staafdiagram dat de revalidant zelf kan aanklikken wat hij of zij het overzichtelijkst vindt. Daarbij is het ook belangrijk dat de revalidant kan aanklikken of zij de informatie van alleen deze week willen zien of bijvoorbeeld een maandelijks overzicht om te kijken of het steeds beter gaat.
 
 ## Doelen instellen
-Het kopje doelen instellen staat er alleen nog statisch. Uiteindelijk is de bedoeling dat wanneer je deze doelen samen met je therapeut instelt dat ze voor 1 week vast staan en daarna weer opnieuw ingesteld kunnen worden. Wanneer je dit instelt moeten de rondjes op de dashboard pagina deze waarde overnemen. Daarnaast is het belangrijk dat het PAM apparaat per user gekoppeld wordt met de website, omdat je anders geen waarde hebt die je kunt vergelijken met je doel. De interface van deze pagina is ook nog beperkt en biedt veel mogelijkheden om verbetert te worden, kijk [hier](https://github.com/NielsPeeters96/meesterproef-Niels/wiki/Inspiratie)bijvoorbeeld bij de voorbeelden die ik heb laten zien bij inspiratie.
+Het kopje doelen instellen staat er alleen nog statisch. Uiteindelijk is de bedoeling dat wanneer je deze doelen samen met je therapeut instelt dat ze voor 1 week vast staan en daarna weer opnieuw ingesteld kunnen worden. Wanneer je dit instelt moeten de rondjes op de dashboard pagina deze waarde overnemen. Daarnaast is het belangrijk dat het PAM apparaat per user gekoppeld wordt met de website, omdat je anders geen waarde hebt die je kunt vergelijken met je doel. 
+
+![Doelstelling](https://github.com/NielsPeeters96/meesterproef-Niels/blob/main/public/images/doelstelling.png?raw=true)
+
+De interface van deze pagina is ook nog beperkt en biedt veel mogelijkheden om verbetert te worden, kijk [hier](https://github.com/NielsPeeters96/meesterproef-Niels/wiki/Inspiratie)bijvoorbeeld bij de voorbeelden die ik heb laten zien bij inspiratie.
 
 ## Navigatie
 De navigatie is momenteel een SVG bestand die ik heb gedownload en als afbeelding heb geïmplementeerd. Later is het natuurlijk de bedoeling dat dit met CSS en icoontjes wordt gedaan, zodat je dit altijd kunt aanpassen mochten er meer pagina's bijkomen of juist pagina's verdwijnen. Ik heb een navigatie balk over de afbeelding gezet met linkjes naar andere pagina's.
