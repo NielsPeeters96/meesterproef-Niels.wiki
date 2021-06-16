@@ -55,3 +55,5 @@ De navigatie is momenteel een SVG bestand die ik heb gedownload en als afbeeldin
 
 ## MongooseDB
 Ben ik me momenteel in aan het verdiepen en over twee weken als ik klaar ben zal ik hier nog neerzetten wat er eventueel verder mee gedaan kan worden. In ieder geval wanneer het inlog systeem gemaakt wordt kan MongooseDB de user opslaan. Daarnaast is het de bedoeling dat de dagelijkse activiteiten per user worden bijgehouden in de database en wanneer je de datum aanpast op de kalender de afgeronde activiteiten van die dag er komen te staan.
+
+## Activiteiten
