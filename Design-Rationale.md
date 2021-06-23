@@ -1,7 +1,5 @@
 Waarom heb ik bepaalde keuzes gemaakt?
 
-## Huisstijl
-
 ## Kleuren
 
 ## Lettertype & Font
@@ -15,3 +13,5 @@ Waarom heb ik bepaalde keuzes gemaakt?
 ## Doel instellen
 
 ## Activiteit toevoegen
+
+## MongoDB
