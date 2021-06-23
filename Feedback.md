@@ -11,3 +11,6 @@ Als feedback kreeg ik omdat ik minder goed ben in programmeren en alles dynamisc
 
 ## Week 4
 Zorg dat je applicatie revalidanten motiveert om te bewegen. Probeer niet het dashboard wat we nu hebben om te bouwen naar een een nieuw design maar kijk hoe je ervoor kunt zorgen dat revalidanten ook echt gaan bewegen en niet alleen naar data kijken. Ze kunnen ook gedemotiveerd raken als ze hun doelen niet bereiken bijvoorbeeld.
+
+## Week 5 Therapeut & Revalidant
+In de laatste week hebben Nathan en ik ons prototype laten zien aan de revalidant (gebruiker) en de therapeut (gebruiker). De therapeut gaf van mijn design aan dat ze het heel fijn vond dat je samen met de revalidant doelen kon instellen en daarnaast een logboek wordt bijgehouden van wat de revalidant allemaal gedaan heeft. Echter gaf ze wel aan dat ze een grafiek mist met wekelijkse informatie waar scores in staan net als op de vorige Hipper website. Dit heb ik vervolgens ook geïmplementeerd in mijn applicatie en in het vervolgtraject gezet hoe Hipper hun eigen gegevens daarin kunnen tonen op zowel wekelijkse als maandelijkse scores. De revalidant gaf ook aan dat hij de oude grafieken miste, dus voor beide gebruikers heb ik dit terug geïmplementeerd. Hij vond de oude website ook goed maar gaf aan dat er altijd ruimte voor verbetering is en kon niet wachten om de prototypes te testen.
