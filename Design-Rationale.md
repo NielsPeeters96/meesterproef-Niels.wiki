@@ -13,9 +13,11 @@ Voordat ik echt code ben gaan type heb ik van tevoren onderzoek gedaan naar insp
 
 ## Activiteiten
 
+
 ## Logboek
 
 ## Doel instellen
+Ik heb ervoor gekozen om dit in mijn applicatie te doen omdat je hierdoor inzicht hebt in hoever je bent en het kan de revalidant motiveren om te bewegen. Wanneer je samen met je therapeut bijvoorbeeld een weekdoel instelt en je ziet op je dashboard dat je dat nog net niet gehaald hebt omdat het rondje nog niet helemaal vol is, gaan de meeste denken 'ohh ik heb het nog niet gehaald, laat ik nog even een klein stukje gaan wandelen'. Dit bleek ook uit de laatste test met de revalidant. Daarnaast vond de therapeut dit ook een grote verbetering t.o.v. de huidige applicatie waarin dit niet mogelijk was. Dit kan eigenlijk als een soort programma dienen voor de revalidant om dit elke week te verbeteren en vervolgens op het dashboard een stijgende lijn te zien in de grafiek.
 
 ## Activiteit toevoegen
 
