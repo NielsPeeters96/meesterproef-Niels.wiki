@@ -82,9 +82,7 @@ Omdat het design op tablet is gemaakt en voor vooral ouderen is het handig om de
        event.waitUntil(
        caches.open(CORE_CACHE).then((cache) => {
        return cache.addAll(assets).then(() => self.skipWaiting());
-    })
-    );
-  });
+    }));});
       ``` 
       ```bash
       self.addEventListener("activate", () => {
