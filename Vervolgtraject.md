@@ -66,7 +66,7 @@ Er moet een inlog systeem gemaakt worden in MongoDB waar de user in opgeslagen w
 Hier staan momenteel eigenlijk alleen plaatjes met een mooie scroll-animatie. Mijn insteek is dat gebruikers hier gemotiveerd van raken en graag op zo'n plaatje willen klikken. In de toekomst is het de bedoeling dat wanneer er op zo'n plaatje geklikt wordt je kunt invoeren hoe de activiteit is gegaan wat vervolgens ook in het logboek wordt getoond als notitie. Als de revalidant weinig heeft bewogen en dat te zien is in de grafiek kunnen zij samen met de therapeut kijken waarom dat was, misschien wel door een blessure of omdat een activiteit toch nog te zwaar was.
 
 ## Serviceworker & Manifest
-Omdat het design op tablet is gemaakt en voor vooral ouderen is het handig om de applicatie te kunnen downloaden en niet steeds een site hoeft in te typen in de browser. Door de serviceworker en het manifest in te richten kunnen ouderen de applicatie op de tablet zetten en hoeven zij alleen op het icoontje te drukken om de applicatie te openen. Het is de bedoeling om een serviceworker.js bestand te maken en manifest.webmanifest. In het bestand Serviceworker.js komt de volgende code:
+Omdat het design op tablet is gemaakt en voor vooral ouderen is het handig om de applicatie te kunnen downloaden en niet steeds een site hoeft in te typen in de browser. Door de serviceworker en het manifest in te richten kunnen ouderen de applicatie op de tablet zetten en hoeven zij alleen op het icoontje te drukken om de applicatie te openen. Het is de bedoeling om een serviceworker.js bestand te maken en manifest.webmanifest. In het bestand **Serviceworker.js komt de volgende code:**
 
     ```bash
        const CORE_CACHE = "site-static";
@@ -76,17 +76,14 @@ Omdat het design op tablet is gemaakt en voor vooral ouderen is het handig om de
        "/img/logo.png",
        "/img/Movie1.jpg",
        "/offline",];
-// installed event
 self.addEventListener("install", (event) => {
   console.log("install");
-  // pre-cache offline page and update cache automaticly
   event.waitUntil(
     caches.open(CORE_CACHE).then((cache) => {
       return cache.addAll(assets).then(() => self.skipWaiting());
     })
     );
   });
-  // activate event
   self.addEventListener("activate", () => {
     console.log("active");
   });
@@ -112,7 +109,7 @@ self.addEventListener("install", (event) => {
     })
     ```  
 
-In het manifest bestand komt de volgende code:
+**In het manifest bestand komt de volgende code:**
 
     ```bash
     "theme_color": "#333333",
