@@ -16,7 +16,7 @@ Zorg ervoor dat Node JS, Express, MongooseDB en D3 geïnstalleerd is. Daarnaast 
     npm install mongoose
     ```
 ## Log-in systeem
-Binnen de tijd ben ik niet toegekomen aan een log-in systeem. Er kan een registratie/login formulier opgesteld worden die gekoppeld wordt met MongooseDB waar de user name en wachtwoord in worden opgeslagen met de bijbehorende informatie. Let hierbij wel op dat Hipper veel gegevens niet mag opslaan vanwege privacy rechten.
+Binnen de tijd ben ik niet toegekomen aan een log-in systeem. Er kan een registratie/login formulier opgesteld worden die gekoppeld wordt met MongooseDB waar de user name en wachtwoord in worden opgeslagen met de bijbehorende informatie. Let hierbij wel op dat Hipper veel gegevens niet mag opslaan vanwege privacy rechten. Deze link geeft uitleg over hoe je een log-in systeem kan maken binnen Node JS: https://betterprogramming.pub/build-a-login-system-in-node-js-f1ba2abd19a
 
 ![Signin](https://cdn.dribbble.com/users/952958/screenshots/6371155/2_4x.png?compress=1&resize=1200x900)
 
