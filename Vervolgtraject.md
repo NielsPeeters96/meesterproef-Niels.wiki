@@ -141,3 +141,6 @@ Omdat het design op tablet is gemaakt en voor vooral ouderen is het handig om de
     ```  
 
 Dit zijn plaatjes die wanneer je de applicatie download op je scherm komen te staan, dus hierbij komt het logo van Hipper op de tablet te staan met daarbij hoe groot het plaatje is.
+
+## Responsive
+Op dit moment had ik ervoor gekozen om een design voor Tablet te maken omdat daar de meeste gebruikers op zitten. Natuurlijk is het van belang om de applicatie ook nog uit te breiden naar een desktop versie maar iedere revalidant en therapeut beschikt over een tablet vandaar dat ik het eerst daarop gefocust heb. Dit zou wel de volgende stap zijn om naar toe te werken, ik heb hier zelf te weinig tijd voor gehad.
