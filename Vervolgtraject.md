@@ -21,7 +21,7 @@ Binnen de tijd ben ik niet toegekomen aan een log-in systeem. Er kan een registr
 ![Signin](https://cdn.dribbble.com/users/952958/screenshots/6371155/2_4x.png?compress=1&resize=1200x900)
 
 ## D3 grafiek
-Er is momenteel één lijn grafiek geïmplementeerd met D3. De bestanden Index.JS en pamscore.ejs zorgen ervoor dat deze op de plek komt te staan waar die nu staat. Op dit moment is er een andere API ingesteld op de grafiek, omdat wij geen gebruik konden maken van de API van Hipper. De bedoeling is natuurlijk dat de dagelijkse scores in deze grafiek komt te staan. Verander bovenin de API link naar de API link van Hipper, vervolgens vind je onderin mij var line wat er op de x en y as komt te staan. Dit moeten elementen uit jullie eigen API zijn dus bijvoorbeeld date en values wat er nu ook in de grafiek staat.
+Er is momenteel één lijn grafiek geïmplementeerd met D3. De bestanden Index.JS en pamscore.ejs zorgen ervoor dat deze op de plek komt te staan waar die nu staat. Op dit moment is er een andere API ingesteld op de grafiek, omdat wij geen gebruik konden maken van de API van Hipper. De bedoeling is natuurlijk dat de dagelijkse scores in deze grafiek komt te staan. Verander bovenin de API link naar de API link van Hipper, vervolgens vind je onderin mij var line wat er op de x en y as komt te staan. Dit moeten elementen uit jullie eigen API zijn dus bijvoorbeeld date en values wat er nu ook in de grafiek staat. Daarnaast is het handig om een knop te maken waarin 1 week achteruit en vooruit genavigeerd kan worden dat de data dus wisselt naar 1 week terug om te kijken welke scores je toen had gehaald.
 
 1. API
     ```bash
@@ -54,6 +54,7 @@ De navigatie is momenteel een SVG bestand die ik heb gedownload en als afbeeldin
 ![Navigatie](https://github.com/NielsPeeters96/meesterproef-Niels/blob/main/public/images/Navigatie.png?raw=true)
 
 ## MongooseDB
-Ben ik me momenteel in aan het verdiepen en over twee weken als ik klaar ben zal ik hier nog neerzetten wat er eventueel verder mee gedaan kan worden. In ieder geval wanneer het inlog systeem gemaakt wordt kan MongooseDB de user opslaan. Daarnaast is het de bedoeling dat de dagelijkse activiteiten per user worden bijgehouden in de database en wanneer je de datum aanpast op de kalender de afgeronde activiteiten van die dag er komen te staan.
+Ben ik me momenteel in aan het verdiepen en over twee weken als ik klaar ben zal ik hier nog neerzetten wat er eventueel verder mee gedaan kan worden. In ieder geval wanneer het inlog systeem gemaakt wordt kan MongooseDB de user opslaan. Dan is het de bedoeling dat er in de database de user wordt opgeslagen en het wachtwoord (geëncrypt voor de veiligheid).
 
 ## Activiteiten
+Hier staan momenteel eigenlijk alleen plaatjes met een mooie scroll-animatie. Mijn insteek is dat gebruikers hier gemotiveerd van raken en graag op zo'n plaatje willen klikken. In de toekomst is het de bedoeling dat wanneer er op zo'n plaatje geklikt wordt je kunt invoeren hoe de activiteit is gegaan wat vervolgens ook in het logboek wordt getoond als notitie. Als de revalidant weinig heeft bewogen en dat te zien is in de grafiek kunnen zij samen met de therapeut kijken waarom dat was, misschien wel door een blessure of omdat een activiteit toch nog te zwaar was.
