@@ -85,6 +85,8 @@ Omdat het design op tablet is gemaakt en voor vooral ouderen is het handig om de
     })
     );
   });
+      ``` 
+      ```bash
       self.addEventListener("activate", () => {
       console.log("active");});
       self.addEventListener("fetch", (event) => {
