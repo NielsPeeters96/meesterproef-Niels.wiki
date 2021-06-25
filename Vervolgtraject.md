@@ -69,19 +69,16 @@ Hier staan momenteel eigenlijk alleen plaatjes met een mooie scroll-animatie. Mi
 Omdat het design op tablet is gemaakt en voor vooral ouderen is het handig om de applicatie te kunnen downloaden en niet steeds een site hoeft in te typen in de browser. Door de serviceworker en het manifest in te richten kunnen ouderen de applicatie op de tablet zetten en hoeven zij alleen op het icoontje te drukken om de applicatie te openen. Het is de bedoeling om een serviceworker.js bestand te maken en manifest.webmanifest. In het bestand Serviceworker.js komt de volgende code:
 
     ```bash
-const CORE_CACHE = "site-static";
-const assets = [
-  "/",
-  "/css/index.css",
-  "/img/logo.png",
-  "/img/Movie1.jpg",
-  "/offline",
-];
-
+       const CORE_CACHE = "site-static";
+       const assets = [
+       "/",
+       "/css/index.css",
+       "/img/logo.png",
+       "/img/Movie1.jpg",
+       "/offline",];
 // installed event
 self.addEventListener("install", (event) => {
   console.log("install");
-  
   // pre-cache offline page and update cache automaticly
   event.waitUntil(
     caches.open(CORE_CACHE).then((cache) => {
@@ -89,15 +86,12 @@ self.addEventListener("install", (event) => {
     })
     );
   });
-  
   // activate event
   self.addEventListener("activate", () => {
     console.log("active");
   });
-  
   self.addEventListener("fetch", (event) => {
     console.log("fetch event for: ", event.request.url);
-    
     event.respondWith(
       caches.open(CORE_CACHE).then(cache => {
         return cache.match(event.request)
@@ -115,14 +109,12 @@ self.addEventListener("install", (event) => {
         })
       })
       )
-      
     })
     ```  
 
 In het manifest bestand komt de volgende code:
 
     ```bash
-{
     "theme_color": "#333333",
     "background_color": "#fff",
     "display": "standalone",
@@ -131,12 +123,10 @@ In het manifest bestand komt de volgende code:
     "name": "Hipper",
     "short_name": "Hipper",
     "icons": [
-        {
             "src": "images/app_icon/icon-192x192.png",
             "sizes": "192x192",
             "type": "image/png"
-        },
-        {
+
             "src": "images/app_icon/icon-256x256.png",
             "sizes": "256x256",
             "type": "image/png"
