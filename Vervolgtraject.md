@@ -59,7 +59,7 @@ De navigatie is momenteel een SVG bestand die ik heb gedownload en als afbeeldin
 
 ![Navigatie](https://github.com/NielsPeeters96/meesterproef-Niels/blob/main/public/images/Navigatie.png?raw=true)
 
-## MongooseDB
+## MongoDB
 Ben ik me momenteel in aan het verdiepen en over twee weken als ik klaar ben zal ik hier nog neerzetten wat er eventueel verder mee gedaan kan worden. In ieder geval wanneer het inlog systeem gemaakt wordt kan MongooseDB de user opslaan. Dan is het de bedoeling dat er in de database de user wordt opgeslagen en het wachtwoord (geëncrypt voor de veiligheid).
 
 ## Activiteiten
